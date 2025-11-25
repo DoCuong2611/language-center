@@ -1,0 +1,164 @@
+/* --- Toàn trang --- */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f1f3f4;
+}
+
+/* --- Header --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f1f3f4; /* nền xám nhạt */
+    padding: 10px 20px;
+    height: 65px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Logo + tên */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.site-name {
+    font-size: 22px;
+    font-weight: 600;
+    color: #0056b3;
+}
+
+/* Ô user info bên phải */
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+.user-info-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #e6f0ff;
+    border-radius: 10px;
+    padding: 8px 14px;
+    transition: 0.3s;
+}
+
+.user-info-box:hover {
+    background-color: #d5e6ff;
+}
+
+.user-icon {
+    font-size: 22px;
+    color: #0056b3;
+}
+
+.username {
+    font-weight: 500;
+    color: #003366;
+}
+
+.logout-link {
+    text-decoration: none;
+}
+
+.logout-icon {
+    font-size: 20px;
+    color: #ff4d4d;
+}
+
+.logout-icon:hover {
+    color: #cc0000;
+}
+
+/* --- Bố cục chung của phần Dashboard --- */
+.dashboard-container {
+    display: flex;
+    min-height: calc(100vh - 65px); /* trừ chiều cao header */
+    background-color: #f1f3f4;
+}
+
+/* Sidebar bên trái */
+.sidebar {
+     position: sticky;         /* giữ cố định khi cuộn trong vùng viewport */
+  top: 65px;                /* tránh đè lên header */
+  width: 240px;
+  min-height: calc(100vh - 65px);
+  background-color: #fff;
+  border-right: 1px solid #ddd;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow-y: auto;
+  z-index: 999;
+}
+
+.sidebar {
+  position: sticky;         /* giữ cố định khi cuộn trong vùng viewport */
+  top: 65px;                /* tránh đè lên header */
+  width: 240px;
+  min-height: calc(100vh - 65px);
+  background-color: #fff;
+  border-right: 1px solid #ddd;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow-y: auto;
+  z-index: 999;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.sidebar a:hover {
+  background-color: #e9f2ff;
+  color: #007bff;
+}
+
+/* Hiệu ứng menu đang chọn (active) */
+.sidebar a.active {
+  background-color: #007bff;
+  color: #fff;
+  font-weight: 600;
+}
+.sidebar ul {
+  list-style: none; /* bỏ dấu chấm */
+  padding-left: 0;  /* bỏ thụt lề mặc định */
+  margin: 0;
+}
+
+/* --- Main content (phần nội dung bên phải) --- */
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+  background-color: #f1f3f4;
+}
+
+/* Thẻ info-card */
+.info-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.info-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}

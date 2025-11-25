@@ -1,0 +1,60 @@
+/* Sidebar styles */
+.sidebar {
+    position: fixed;
+    top: 65px; /* Chiều cao của header */
+    left: 0;
+    bottom: 0;
+    width: 250px;
+    background: #ffffff;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.sidebar .nav-link {
+    padding: 10px 15px;
+    color: #333;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    margin-bottom: 5px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #f0f7ff;
+    color: #0056b3;
+}
+
+.sidebar .nav-link.active {
+    background-color: #e6f0ff;
+    color: #0056b3;
+    font-weight: 500;
+}
+
+.sidebar .nav-link i {
+    font-size: 1.1em;
+    width: 24px;
+    text-align: center;
+}
+
+.sidebar hr {
+    margin: 1rem 0;
+    color: #dee2e6;
+    opacity: 0.5;
+}
+
+.sidebar .text-danger {
+    color: #dc3545;
+}
+
+.sidebar .text-danger:hover {
+    background-color: #fff5f5;
+    color: #dc3545;
+}
+
+/* Container adjustment for sidebar */
+.container {
+    margin-left: 250px;
+    margin-top: 65px; /* Match header height */
+    padding: 20px;
+    transition: margin-left 0.3s ease;
+}

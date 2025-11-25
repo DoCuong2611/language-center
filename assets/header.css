@@ -1,0 +1,79 @@
+/* --- Header tổng thể --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    height: 65px;
+}
+
+/* --- Bên trái: Logo và tên trung tâm --- */
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* --- Logo FIT Center (chuẩn responsive) --- */
+.logo {
+    max-width: 80px;      /* ✅ Giới hạn chiều ngang logo */
+    max-height: 55px;     /* ✅ Giới hạn chiều cao (phù hợp header cao 65px) */
+    width: auto;          /* ✅ Giữ đúng tỷ lệ */
+    height: auto;
+    object-fit: contain;  /* Không bị méo */
+    display: block;
+}
+
+
+.site-name {
+    font-size: 22px;
+    font-weight: 600;
+    color: #0056b3;
+}
+
+/* --- Bên phải: Ô thông tin người dùng --- */
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+.user-info-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #e6f0ff;
+    border-radius: 10px;
+    padding: 8px 14px;
+    transition: all 0.3s ease;
+}
+
+.user-info-box:hover {
+    background-color: #d5e6ff;
+    box-shadow: 0 2px 8px rgba(0, 86, 179, 0.1);
+}
+
+.user-icon {
+    font-size: 22px;
+    color: #0056b3;
+}
+
+.username {
+    font-weight: 500;
+    color: #003366;
+}
+
+.logout-link {
+    text-decoration: none;
+}
+
+.logout-icon {
+    font-size: 20px;
+    color: #ff4d4d;
+    transition: color 0.3s;
+}
+
+.logout-icon:hover {
+    color: #cc0000;
+}
